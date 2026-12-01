@@ -58,10 +58,11 @@ body{
   }
 
 #home-logo-text {
-  width: auto;
-  display: block;
-  margin: auto;
-  padding: 25px;
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    padding: 0;
 }
  
   .home-menu-item {
