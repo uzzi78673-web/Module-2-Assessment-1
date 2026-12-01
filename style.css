@@ -24,7 +24,24 @@ body{
     background-attachment: fixed;
     background-repeat: no-repeat;
     background-size: cover;
-  }
+    }
+
+.header {
+  background-color: #2196f3;
+  width: 100%;
+  height: 50px;
+  top: 0;
+
+  position: fixed;
+  overflow: hidden;
+
+  text-align: center;
+}
+
+.header i {
+  float: left;
+  padding: 17px 0px 0px 17px;
+}  
 
   #home-logo-img {
     width: 50px;
