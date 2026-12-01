@@ -93,10 +93,10 @@ body{
     text-decoration: none;
 }
 
+.mea.meals-list a:link,
 .meals-list a:visited {
     color: #1a1a1a;
     text-decoration: none;
-}
 }
 
 .meals-list-item {
