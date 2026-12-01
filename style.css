@@ -51,3 +51,15 @@ body{
 .meals-list a {
   text-decoration: none;
 }
+
+.meals-list-item {
+  border: solid #1a1a1a;
+  margain: 10px;
+}
+
+.meals-list-items h1{
+  font-weight: bold;
+  font-size: 20px;
+  color: #1a1a1a;
+  padding-left: 10px;
+}
