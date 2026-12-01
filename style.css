@@ -139,6 +139,13 @@ body{
   padding: 5px;
 }
 
+.recipe-details h2{
+  font-size: 20px;
+  text-align: left;
+  margin: 0;
+  marging-left: 10px;
+}
+
 .recipe-details-info {
   margin-left: 25px;
   margin-right: 25px;
