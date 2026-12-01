@@ -176,4 +176,11 @@ input[type=checkbox]:checked + label:before {
   line-height: 25px;
   margin-left: 15px;
 }
-  
+
+.recipe-details-steps {
+  padding-top: 20px;
+}
+
+.recipe-details-steps {
+  padding-left: 28px;
+}
