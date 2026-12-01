@@ -41,14 +41,22 @@ body{
 .header i {
   float: left;
   padding: 17px 0px 0px 17px;
+  color: #ffffff;
 }  
 
-  #home-logo-img {
+.header img {
+  width: 150px; 
+  padding-top: 14px;
+  padding-right: 25px;
+}
+ 
+#home-logo-img {
     width: 50px;
     display: block;
     margin: auto;
     padding: 25px 10px 10px 10px;
   }
+.header 
 
 #home-logo-text {
   width: auto;
@@ -71,6 +79,10 @@ body{
   margin: auto;
   margin-bottom: 10px;
   width: 80%;
+}
+
+#meals {
+  padding-top: 50px:
 }
 
 .meals-list {
