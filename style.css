@@ -11,6 +11,10 @@ body{
   height: 100%;
   }
 
+  .body-home {
+    background-image: url('images/background-01-port.png');
+  }
+
   .home-menu-item {
   text-decoration: none;
   text-transform: uppercase;
