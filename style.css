@@ -146,6 +146,7 @@ body{
 
 .recipe-details-info p {
   font-size: 13px;
+  display: inline-block;
 }
 
   
