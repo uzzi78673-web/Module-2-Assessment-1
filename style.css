@@ -49,19 +49,23 @@ body{
   width: 80%;
 }
 
+.meals-list {
+    width: 100%;
+}
+
 .meals-list a {
     text-decoration: none;
 }
 
 .meals-list-item {
     display: block;
-    box-sizing: border-box;
-    width: calc(100% - 20px);
-    min-height: 85px;
-    border: 5px solid #1a1a1a;
+    width: auto;
     margin: 10px;
     padding: 10px;
+    min-height: 65px;
+    border: 5px solid #1a1a1a;
     background-color: #ffffff;
+    box-sizing: border-box;
 }
 
 .meals-list-item h1 {
