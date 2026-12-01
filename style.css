@@ -48,3 +48,6 @@ body{
   margin-bottom: 10px;
   width: 80%;
 }
+.meals-list a {
+  text-decoration: none;
+}
