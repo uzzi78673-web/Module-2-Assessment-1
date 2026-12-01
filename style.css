@@ -182,5 +182,5 @@ input[type=checkbox]:checked + label:before {
 }
 
 .recipe-details-steps {
-  padding-left: 28px;
+  padding-left: 20px;
 }
