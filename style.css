@@ -49,31 +49,35 @@ body{
   width: 80%;
 }
 .meals-list a {
-  text-decoration: none;
+    text-decoration: none;
+    display: block;
 }
 
 .meals-list-item {
-  border: 5px solid #1a1a1a;
-  margin: 10px;
+    display: block;
+    border: 5px solid #1a1a1a;
+    margin: 10px;
+    padding: 0 10px;
+    background-color: #ffffff;
+    overflow: hidden;
 }
 
 .meals-list-item h1 {
-  font-weight: bold;
-  font-size: 20px;
-  color: #1a1a1a;
-  padding-left: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #1a1a1a;
+    margin-bottom: 12px;
 }
 
-  .meals-list-item i {
+.meals-list-item i {
     float: right;
     color: #1a1a1a;
-    padding-right: 20px;
-  }
-  
-  .meals-list-item p{
+    padding-right: 5px;
+}
+
+.meals-list-item p {
     font-size: 15px;
     font-style: italic;
     color: #4d4d4d;
     margin-top: -7px;
-    padding-left: 10px;
-  }
+}
