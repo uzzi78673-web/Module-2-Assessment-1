@@ -63,3 +63,10 @@ body{
   color: #1a1a1a;
   padding-left: 10px;
 }
+  .meals-list-item p {
+    font-size: 15px;
+    font-style: italic;
+    color: #4d4d4d;
+    margin-top: -7px
+    padding-left: 10px;
+  }
