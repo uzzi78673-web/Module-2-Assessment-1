@@ -7,4 +7,9 @@
   font-weight: bold;
   text-align: center;
   border: 5px solid black;
+
+  display: block;
+  margin: auto;
+  margin-bottom: 10px;
+  width: 80%;
 }
