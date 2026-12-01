@@ -18,6 +18,13 @@ body{
     background-repeat: no-repeat;
     background-size: cover;
   }
+ .body-meals {
+    background-image: url('images/background-02-port.png');
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
 
   #home-logo-img {
     width: 50px;
