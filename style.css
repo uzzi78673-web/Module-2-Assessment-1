@@ -63,6 +63,13 @@ body{
   color: #1a1a1a;
   padding-left: 10px;
 }
+
+  .meals-list-item i {
+    float: right;
+    color: #1a1a1a;
+    padding-right: 20px;
+  }
+  
   .meals-list-item p {
     font-size: 15px;
     font-style: italic;
