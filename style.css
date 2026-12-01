@@ -82,7 +82,7 @@ body{
 }
 
 #meals {
-  padding-top: 50px;
+  padding-top: 60px;
 }
 
 .meals-list {
@@ -97,8 +97,8 @@ body{
     display: block;
     width: auto;
     margin: 10px;
-    padding: 10px;
-    min-height: 65px;
+    padding: 15px;
+    min-height: 90px;
     border: 5px solid #1a1a1a;
     background-color: #ffffff;
     box-sizing: border-box;
@@ -114,8 +114,7 @@ body{
 .meals-list-item i {
     float: right;
     color: #1a1a1a;
-    padding-right: 5px;
-}
+    }
 
 .meals-list-item p {
     font-size: 15px;
