@@ -46,9 +46,9 @@ body{
 
 .header img {
   width: 150px; 
+  height: auto;
   padding-top: 14px;
-  padding-right: 25px;
-}
+  }
  
 #home-logo-img {
     width: 50px;
@@ -82,7 +82,7 @@ body{
 }
 
 #meals {
-  padding-top: 50px:
+  padding-top: 50px;
 }
 
 .meals-list {
