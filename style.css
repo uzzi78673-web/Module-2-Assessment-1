@@ -18,6 +18,21 @@ body{
     background-repeat: no-repeat;
   }
 
+  #home-logo-img {
+    width: 50px;
+    display: block;
+    margin: auto;
+    padding: 25px 10px 10px 10px;
+  }
+
+#home-logo-text {
+  width: 50px;
+  display: block;
+  margin: auto;
+  pudding: 25px;
+}
+
+  
   .home-menu-item {
   text-decoration: none;
   text-transform: uppercase;
