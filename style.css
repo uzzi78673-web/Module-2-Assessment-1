@@ -1,1 +1,10 @@
+.home-menu-item {
+  text decoration: none;
+  text transform: uppercase;
 
+ colour: black;
+  font-size: 25px;
+  font-weight: bold;
+  text-align: center;
+  border: 5px solid black;
+}
