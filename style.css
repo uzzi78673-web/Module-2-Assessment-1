@@ -123,6 +123,19 @@ body{
     margin: 0;
 }
 
+#recipe {
+  padding-top: 25px;
+}
+
 .recipe-details img {
   width: 100%;
 }
+
+.recipe-details h1 {
+  font-size: 25px;
+  text-align: center;
+  border: 5px solid #1a1a1a;
+  margin: 10px;
+  padding: 5px;
+}
+
