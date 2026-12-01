@@ -31,7 +31,7 @@ input[type=checkbox] {
 }
 
 input[type=checkbox] + label:before {
-  font-family: fontAwesome;
+  font-family: FontAwesome;
   display: inline-block;
 
   content: "\f0c8";
@@ -40,7 +40,7 @@ input[type=checkbox] + label:before {
 }
 
 input[type=checkbox]:checked + label:before {
-  content: "\f14a"
+  content: "\f14a";
 }
 
 .header {
